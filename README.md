@@ -8,6 +8,11 @@ I build production web applications end to end and am currently going deeper int
 
 ## Featured Projects
 
+### TaxWise NG — Nigerian Tax RAG + Evals
+Tax Q&A over the 2025 Nigerian tax Acts with section-level citations, hybrid pgvector + full-text retrieval, streaming DeepSeek answers, and an eval harness with tuning and held-out question sets.
+[Code](https://github.com/abdul-codes/taxwise-ng)
+`Python` `FastAPI` `PostgreSQL` `pgvector` `DeepSeek` `React` `TypeScript`
+
 ### Lectern — Instructor-Led LMS
 A learning management system for training centers: scheduled classes, course materials, enrolments, quizzes and AI-assisted quiz authoring.
 [Code](https://github.com/abdul-codes/instructor-led-lms) · [Live](https://instructor-led-lms.vercel.app)
@@ -32,7 +37,7 @@ AI-powered food recommendations by health condition, fitness goal or country, wi
 
 ## Tech I Use
 
-TypeScript · Python · JavaScript · SQL · React · React Native · Next.js · Node.js · Express · Django · PostgreSQL · MongoDB · Redis · Prisma · Docker · GitHub Actions
+TypeScript · Python · JavaScript · SQL · React · React Native · Next.js · Node.js · Express · Django · FastAPI · PostgreSQL · pgvector · MongoDB · Redis · Prisma · Docker · GitHub Actions
 
 ## Contact
 
